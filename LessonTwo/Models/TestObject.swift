@@ -6,3 +6,9 @@
 //
 
 import Foundation
+struct TestObject : Codable,Identifiable {
+    
+    let id: String
+    
+    let name : String
+}

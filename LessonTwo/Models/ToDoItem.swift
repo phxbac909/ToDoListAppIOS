@@ -6,12 +6,12 @@
 //
 
 import Foundation
-struct ToDoListItem: Identifiable,Codable {
+struct ToDoItem: Identifiable,Codable {
     let id: String
     let title: String
     var isDone: Bool
     let content : String
-    let date : Date
+    let date : TimeInterval
     
     mutating func setDone(_ done: Bool) {
         self.isDone = done
